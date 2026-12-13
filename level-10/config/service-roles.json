@@ -1,0 +1,51 @@
+[
+  {
+    "role_id": "vpc.publicAdmin",
+    "subject": {
+      "id": "ajegq5hv4edq0006mtq7",
+      "type": "serviceAccount"
+    }
+  },
+  {
+    "role_id": "monitoring.viewer",
+    "subject": {
+      "id": "ajegq5hv4edq0006mtq7",
+      "type": "serviceAccount"
+    }
+  },
+  {
+    "role_id": "storage.editor",
+    "subject": {
+      "id": "ajecf9rqugj2qsvk0b2g",
+      "type": "serviceAccount"
+    }
+  },
+  {
+    "role_id": "ymq.reader",
+    "subject": {
+      "id": "ajecf9rqugj2qsvk0b2g",
+      "type": "serviceAccount"
+    }
+  },
+  {
+    "role_id": "compute.editor",
+    "subject": {
+      "id": "ajegq5hv4edq0006mtq7",
+      "type": "serviceAccount"
+    }
+  },
+  {
+    "role_id": "iam.serviceAccounts.user",
+    "subject": {
+      "id": "ajegq5hv4edq0006mtq7",
+      "type": "serviceAccount"
+    }
+  },
+  {
+    "role_id": "ymq.writer",
+    "subject": {
+      "id": "ajecf9rqugj2qsvk0b2g",
+      "type": "serviceAccount"
+    }
+  }
+]

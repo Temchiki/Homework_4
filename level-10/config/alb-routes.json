@@ -1,0 +1,36 @@
+{
+  "name": "artyom-host",
+  "routes": [
+    {
+      "name": "hw4-10-api",
+      "http": {
+        "match": {
+          "path": {
+            "prefix_match": "/hw4-10/"
+          }
+        },
+        "route": {
+          "backend_group_id": "ds7s8hb6gfhbnnin4ai0",
+          "timeout": "35s",
+          "prefix_rewrite": "/"
+        }
+      }
+    },
+    {
+      "name": "main-route",
+      "http": {
+        "match": {
+          "path": {
+            "prefix_match": "/"
+          }
+        },
+        "route": {
+          "backend_group_id": "ds7je0791ftsalfo1ep2",
+          "timeout": "60s",
+          "auto_host_rewrite": false
+        }
+      }
+    }
+  ],
+  "route_options": {}
+}

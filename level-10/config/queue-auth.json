@@ -1,0 +1,7 @@
+{
+  "time": "2026-12-07T22:36:40+03:00",
+  "request": "GetQueueAttributes without an AWS signature",
+  "queue": "https://message-queue.api.cloud.yandex.net/b1gg1oe48vp1vsmm7pkl/dj600000016d1phk00pp/hw4-10-tasks",
+  "status": 400,
+  "error": "IncompleteSignature"
+}

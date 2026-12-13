@@ -1,0 +1,11 @@
+[
+  {
+    "id": "d4e2sgc5s078q4mb7e6n",
+    "function_id": "d4egdn73h9gk2sldvdkg",
+    "runtime": "python312",
+    "entrypoint": "main.handler",
+    "status": "ACTIVE",
+    "service_account_id": "ajecf9rqugj2qsvk0b2g",
+    "execution_timeout": "20s"
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "id": "cl1ul0fnjlbtos0uvl2v",
+  "name": "hw4-10-workers",
+  "service_account_id": "ajegq5hv4edq0006mtq7",
+  "scale_policy": {
+    "auto_scale": {
+      "min_zone_size": "1",
+      "max_size": "3",
+      "measurement_duration": "60s",
+      "warmup_duration": "60s",
+      "stabilization_duration": "120s",
+      "initial_size": "1",
+      "custom_rules": [
+        {
+          "rule_type": "WORKLOAD",
+          "metric_type": "GAUGE",
+          "metric_name": "queue.messages.stored_count",
+          "labels": {
+            "queue": "hw4-10-tasks"
+          },
+          "target": 3,
+          "service": "message-queue"
+        }
+      ],
+      "auto_scale_type": "REGIONAL"
+    }
+  },
+  "deploy_policy": {
+    "max_unavailable": "1",
+    "max_deleting": "2",
+    "max_creating": "2",
+    "strategy": "PROACTIVE"
+  },
+  "allocation_policy": {
+    "zones": [
+      {
+        "zone_id": "ru-central1-a"
+      }
+    ]
+  },
+  "auto_healing_policy": {
+    "auto_healing_action": "RECREATE"
+  },
+  "instance_template": {
+    "service_account_id": "ajecf9rqugj2qsvk0b2g",
+    "scheduling_policy": {
+      "preemptible": true
+    },
+    "resources_spec": {
+      "memory": "2147483648",
+      "cores": "2",
+      "core_fraction": "20"
+    },
+    "boot_disk_spec": {
+      "mode": "READ_WRITE",
+      "disk_spec": {
+        "type_id": "network-hdd",
+        "size": "5368709120",
+        "image_id": "fd8lfmn4a9hoi2em0k2q"
+      }
+    },
+    "network_interface_specs": [
+      {
+        "network_id": "enp6d8822l2jr069dh8v",
+        "subnet_ids": [
+          "e9btvdk7o9m14p076emn"
+        ],
+        "primary_v4_address_spec": {
+          "one_to_one_nat_spec": {
+            "ip_version": "IPV4"
+          }
+        },
+        "security_group_ids": [
+          "enpbn5apulp34aj1p497"
+        ]
+      }
+    ]
+  }
+}
